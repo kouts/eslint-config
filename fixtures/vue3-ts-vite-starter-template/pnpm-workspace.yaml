@@ -12,3 +12,9 @@ minimumReleaseAgeExclude:
   - '@vue/shared@3.5.43'
   - prettier@3.9.8
   - vue@3.5.43
+  - '@volar/language-core@2.4.33'
+  - '@volar/language-service@2.4.33'
+  - '@volar/source-map@2.4.33'
+  - '@volar/typescript@2.4.33'
+  - '@vue/language-core@3.4.1'
+  - vue-tsc@3.4.1
