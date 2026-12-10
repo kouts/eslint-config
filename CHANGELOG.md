@@ -1,3 +1,13 @@
+## [3.1.15](https://github.com/kouts/eslint-config/compare/v3.1.14...v3.1.15) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** refresh root and Vue fixture packages ([af1e836](https://github.com/kouts/eslint-config/commit/af1e836fd5fde0f9061e28893b3299168d219ba0))
+* **deps:** refresh root and Vue fixture packages ([8077f97](https://github.com/kouts/eslint-config/commit/8077f97a432bf2b1c7c66fc8884b5ee7625038c8))
+* **deps:** update cross-spawn to 7.1.1 ([5d04f80](https://github.com/kouts/eslint-config/commit/5d04f805c51634bc70566851e3bf9242e9c32410))
+* **deps:** update packages ([3e59637](https://github.com/kouts/eslint-config/commit/3e596378040718cae1ccf468209f55bc3ca0e073))
+
 ## [3.1.14](https://github.com/kouts/eslint-config/compare/v3.1.13...v3.1.14) (2026-11-16)
 
 
