@@ -10,11 +10,10 @@ describe('vue-require-name-in-setup rule', () => {
       },
     })
 
-    const configs = await eslint.calculateConfigForFile('test-component.vue')
-    const ruleSetting = configs.rules?.['kouts/vue-require-name-in-setup']
+    const calculatedConfig = await eslint.calculateConfigForFile('test-component.vue')
+    const ruleSetting = calculatedConfig?.rules?.['kouts/vue-require-name-in-setup']
 
-    expect(ruleSetting).toBeDefined()
-    expect(ruleSetting[0] === 2 || ruleSetting[0] === 'error').toBe(true)
+    expect(ruleSetting?.[0]).toBe(2)
   })
 
   it('should report an error when <script setup> component has no defineOptions name', async () => {
