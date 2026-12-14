@@ -1,3 +1,10 @@
+## [3.1.16](https://github.com/kouts/eslint-config/compare/v3.1.15...v3.1.16) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update root and Vue fixture packages ([36e7f9f](https://github.com/kouts/eslint-config/commit/36e7f9fbf3bb7f41b3dc864bc9fc29c012a25c7a))
+
 ## [3.1.15](https://github.com/kouts/eslint-config/compare/v3.1.14...v3.1.15) (2026-12-10)
 
 
