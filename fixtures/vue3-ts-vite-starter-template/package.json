@@ -4,7 +4,7 @@
   "version": "0.0.0-semantic-release",
   "license": "MIT",
   "repository": "https://github.com/kouts/vue3-ts-vite-starter-template",
-  "packageManager": "pnpm@11.29.0",
+  "packageManager": "pnpm@11.29.1",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26"
   },
@@ -24,25 +24,25 @@
   "dependencies": {
     "pinia": "^4.1.0",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@kouts/eslint-config": "link:../..",
     "@tailwindcss/vite": "^4.3.5",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/compiler-sfc": "^3.5.47",
     "@vue/test-utils": "^2.6.0",
-    "eslint": "^10.16.0",
-    "jsdom": "^31.0.1",
-    "prettier": "^3.10.2",
+    "eslint": "^10.17.0",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "tailwindcss": "^4.3.5",
     "typescript": "6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.1"
   }

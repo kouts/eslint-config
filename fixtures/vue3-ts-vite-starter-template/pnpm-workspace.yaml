@@ -10,7 +10,7 @@ minimumReleaseAgeExclude:
   - '@vue/runtime-dom@3.5.43'
   - '@vue/server-renderer@3.5.43'
   - '@vue/shared@3.5.43'
-  - prettier@3.9.8
+  - prettier@3.9.8 || 3.10.3
   - vue@3.5.43
   - '@volar/language-core@2.4.33'
   - '@volar/language-service@2.4.33'
@@ -18,3 +18,5 @@ minimumReleaseAgeExclude:
   - '@volar/typescript@2.4.33'
   - '@vue/language-core@3.4.1'
   - vue-tsc@3.4.1
+  - jsdom@31.3.0
+  - whatwg-url@17.3.2

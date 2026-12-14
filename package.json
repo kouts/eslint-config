@@ -2,7 +2,7 @@
   "name": "@kouts/eslint-config",
   "type": "module",
   "version": "0.0.0-semantic-release",
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26"
   },
@@ -78,21 +78,21 @@
   "dependencies": {
     "@eslint/js": "10.0.1",
     "@vitest/eslint-plugin": "1.6.28",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-html": "8.2.1",
-    "eslint-plugin-import-x": "4.19.0",
+    "eslint-plugin-import-x": "4.20.1",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-simple-import-sort": "14.0.0",
     "eslint-plugin-vue": "10.13.0",
     "neostandard": "0.14.2",
-    "prettier": "3.10.2"
+    "prettier": "3.10.3"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@types/estree": "1.0.11",
-    "@types/node": "26.6.11",
-    "eslint": "10.16.0",
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "pkgroll": "2.29.1",
