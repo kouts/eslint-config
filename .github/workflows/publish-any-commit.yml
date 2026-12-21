@@ -38,4 +38,6 @@ jobs:
       - name: Run Vue fixture quality checks 🧪
         run: pnpm --dir fixtures/vue3-ts-vite-starter-template run quality
 
-      - run: pnpx pkg-pr-new publish
+      - name: Publish package preview
+        if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
+        run: pnpx pkg-pr-new publish
